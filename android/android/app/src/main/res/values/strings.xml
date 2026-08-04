@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NexFam</string>
+    <string name="title_activity_main">NexFam</string>
+    <string name="package_name">com.nexfam.app</string>
+    <string name="custom_url_scheme">com.nexfam.app</string>
+</resources>

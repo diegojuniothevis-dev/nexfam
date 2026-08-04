@@ -1,0 +1,24 @@
+{
+  "name": "nexfam-android",
+  "version": "1.0.0",
+  "description": "Aplicativo Android do NexFam - Gestão Financeira Familiar",
+  "main": "index.js",
+  "scripts": {
+    "sync": "npx cap sync android",
+    "open:android": "npx cap open android",
+    "apk:debug": "cd android && gradlew.bat assembleDebug",
+    "aab:release": "cd android && gradlew.bat bundleRelease"
+  },
+  "keywords": [],
+  "author": "NexFam",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "@capacitor/android": "^8.5.0",
+    "@capacitor/cli": "^8.5.0",
+    "@capacitor/core": "^8.5.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5"
+  }
+}

@@ -1,0 +1,41 @@
+NEXFAM ANDROID - APK E PLAY STORE
+
+ATUALIZAÇÃO V7
+- Cadastro e saldo real de contas.
+- Pagamento total ou parcial de faturas com conta pagadora.
+- Conciliação sem duplicar despesas, histórico e estorno.
+- Bloqueio de pagamento quando a conta não possui saldo suficiente.
+
+IDENTIFICAÇÃO
+- Nome: NexFam
+- Pacote: com.nexfam.app
+- Site conectado: https://diegojuniothevis-dev.github.io/nexfam/
+- Banco: Supabase NexFam
+
+COMO ABRIR NO ANDROID STUDIO
+1. Descompacte este projeto em uma pasta sem acentos.
+2. Abra o Android Studio.
+3. Clique em Open.
+4. Selecione a pasta "android" existente neste projeto.
+5. Aguarde o Gradle e o Android SDK terminarem a sincronização.
+
+GERAR APK PARA INSTALAÇÃO DIRETA
+1. No Android Studio, abra Build > Build Bundle(s) / APK(s) > Build APK(s).
+2. Use o APK gerado em app/build/outputs/apk/debug/app-debug.apk.
+3. Para distribuição externa, gere uma versão release assinada.
+
+GERAR AAB PARA PLAY STORE
+1. Abra Build > Generate Signed App Bundle or APK.
+2. Escolha Android App Bundle.
+3. Crie e guarde com segurança o arquivo de assinatura (.jks).
+4. Selecione release e conclua.
+5. O arquivo ficará em app/build/outputs/bundle/release/app-release.aab.
+
+IMPORTANTE
+- Nunca perca o arquivo .jks nem sua senha. Eles serão necessários para todas
+  as atualizações futuras na Play Store.
+- O aplicativo carrega a versão publicada do NexFam. As melhorias no GitHub
+  Pages aparecem no aplicativo sem exigir novo APK.
+- O login e os dados permanecem no Supabase, separados por usuário.
+- Para a Play Store serão necessários ícone final, screenshots, política de
+  privacidade e ficha de segurança de dados.

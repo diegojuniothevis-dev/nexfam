@@ -1,0 +1,18 @@
+{
+	"appId": "com.nexfam.app",
+	"appName": "NexFam",
+	"webDir": "www",
+	"server": {
+		"url": "https://diegojuniothevis-dev.github.io/nexfam/",
+		"cleartext": false,
+		"allowNavigation": [
+			"diegojuniothevis-dev.github.io",
+			"xfvcryztmmlrfaeozefb.supabase.co"
+		]
+	},
+	"android": {
+		"allowMixedContent": false,
+		"captureInput": true,
+		"webContentsDebuggingEnabled": false
+	}
+}

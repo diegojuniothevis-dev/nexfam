@@ -1,0 +1,35 @@
+NEXFAM - ATIVAÇÃO DO ACESSO POR E-MAIL
+
+ATUALIZAÇÃO V7 - CONTAS E CONCILIAÇÃO DE CARTÕES
+
+- Cadastro de contas bancárias, digitais, poupança, carteira e investimentos.
+- Saldo real por conta: saldo inicial + receitas pagas - despesas pagas - pagamentos de faturas.
+- Pagamento total ou parcial da fatura com escolha da conta pagadora.
+- Histórico de conciliações e estorno com recomposição automática do saldo.
+- O pagamento da fatura não é contabilizado novamente como despesa.
+- Aviso e bloqueio quando a conta escolhida não possui saldo suficiente.
+
+1. Crie um projeto gratuito em https://supabase.com
+2. No painel do projeto, abra SQL Editor.
+3. Execute o arquivo NexFam_Supabase_Seguranca.sql.
+4. Em Project Settings > API, copie:
+   - Project URL
+   - chave pública anon/publishable
+5. Abra NexFam_Gestao_Financeira.html.
+6. Na tela de login, expanda “Configurar banco em nuvem”.
+7. Cole a URL e a chave pública e clique em Salvar configuração.
+8. Clique em Criar conta e cadastre nome, e-mail e senha.
+9. Caso a confirmação de e-mail esteja habilitada, confirme pelo e-mail recebido.
+
+SEGURANÇA
+
+Cada registro recebe o identificador interno do usuário autenticado. As regras RLS
+do banco permitem ler, incluir, alterar ou excluir somente quando o user_id do
+registro é igual ao usuário da sessão. A chave privada service_role nunca deve ser
+colocada no HTML.
+
+MODO LOCAL
+
+Sem Supabase, o NexFam oferece um modo local para demonstração. Os dados ficam
+separados por conta neste navegador, mas essa opção não substitui a segurança do
+banco em nuvem e não sincroniza entre aparelhos.
