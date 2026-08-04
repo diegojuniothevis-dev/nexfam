@@ -3,6 +3,9 @@ NEXFAM - ATIVAÇÃO DO ACESSO POR E-MAIL
 ATUALIZAÇÃO V7 - CONTAS E CONCILIAÇÃO DE CARTÕES
 
 - Cadastro de contas bancárias, digitais, poupança, carteira e investimentos.
+- Transferência de saldo entre contas sem duplicar receitas ou despesas.
+- Conciliação bancária pelo saldo do extrato, com ajuste identificado.
+- Importação de extrato OFX/QFX com bloqueio de duplicidades.
 - Saldo real por conta: saldo inicial + receitas pagas - despesas pagas - pagamentos de faturas.
 - Pagamento total ou parcial da fatura com escolha da conta pagadora.
 - Histórico de conciliações e estorno com recomposição automática do saldo.

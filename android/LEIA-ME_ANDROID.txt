@@ -2,6 +2,8 @@ NEXFAM ANDROID - APK E PLAY STORE
 
 ATUALIZAÇÃO V7
 - Cadastro e saldo real de contas.
+- Transferência de saldo entre contas sem duplicar receitas ou despesas.
+- Conciliação bancária e importação de extrato OFX/QFX.
 - Pagamento total ou parcial de faturas com conta pagadora.
 - Conciliação sem duplicar despesas, histórico e estorno.
 - Bloqueio de pagamento quando a conta não possui saldo suficiente.
