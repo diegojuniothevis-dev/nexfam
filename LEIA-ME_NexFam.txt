@@ -1,5 +1,19 @@
 NEXFAM - ATIVAÇÃO DO ACESSO POR E-MAIL
 
+ATUALIZAÇÃO V7.2 - CENTRAL DE ALERTAS E PREVISÃO FINANCEIRA
+
+- Central interna com sino, contador e histórico por usuário.
+- Alertas de contas vencidas, do dia e dos próximos 7/30 dias.
+- Ações para dar baixa, editar, adiar e compartilhar no WhatsApp.
+- Resumo diário e previsão de saldo após os compromissos dos próximos 30 dias.
+- Recorrências semanais, mensais, anuais e por intervalo personalizado.
+- Configuração individual sincronizada no mesmo backup e nuvem do usuário.
+- Notificações do navegador e notificações locais no Android quando autorizadas.
+- Relatório final com compromissos futuros, alertas e projeção de caixa.
+
+O WhatsApp é opcional: a Central de Alertas funciona sem Meta, Twilio ou outro
+servidor. O botão de compartilhamento abre a mensagem pronta para confirmação.
+
 ATUALIZAÇÃO V7 - CONTAS E CONCILIAÇÃO DE CARTÕES
 
 - Cadastro de contas bancárias, digitais, poupança, carteira e investimentos.

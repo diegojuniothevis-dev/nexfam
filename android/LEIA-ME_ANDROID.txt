@@ -1,5 +1,13 @@
 NEXFAM ANDROID - APK E PLAY STORE
 
+ATUALIZAÇÃO V7.2
+- Central de alertas interna com histórico, adiamento e baixa rápida.
+- Notificações locais do Android após autorização do usuário.
+- Previsão de saldo para os próximos 30 dias e resumo financeiro diário.
+- Recorrências semanais, mensais, anuais e personalizadas.
+- Compartilhamento opcional de mensagens prontas pelo WhatsApp.
+- Relatório final com compromissos futuros e projeção de caixa.
+
 ATUALIZAÇÃO V7
 - Cadastro e saldo real de contas.
 - Transferência de saldo entre contas sem duplicar receitas ou despesas.
