@@ -1,0 +1,62 @@
+name: Compilar APK Android
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "android/**"
+      - ".github/workflows/build-android-apk.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build-apk:
+    name: Gerar APK NexFam
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    defaults:
+      run:
+        working-directory: android
+
+    steps:
+      - name: Baixar projeto
+        uses: actions/checkout@v4
+
+      - name: Configurar Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: gradle
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: android/package-lock.json
+
+      - name: Instalar dependências
+        run: npm ci
+
+      - name: Sincronizar Capacitor
+        run: npx cap sync android
+
+      - name: Permitir execução do Gradle
+        run: chmod +x android/gradlew
+
+      - name: Compilar APK
+        run: ./gradlew assembleDebug --no-daemon
+        working-directory: android/android
+
+      - name: Publicar APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: NexFam-Android-V7
+          path: android/android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 30
